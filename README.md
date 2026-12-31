@@ -1,15 +1,7 @@
 <h1 align="center">Hi 👋, I'm Nazir Khan Wazir</h1>
-<h3 align="center">A passionate Odoo developer</h3>
-
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=nazirkhanwazir&label=Profile%20views&color=0e75b6&style=flat" alt="nazirkhanwazir" /> </p>
 
 <p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=nazirkhanwazir" alt="nazirkhanwazir" /></a> </p>
-
-- 🔭 I’m currently working on **different Odoo Projects**
-
-- 👯 I’m looking to collaborate on **architecture of odoo.**
-
-- 💬 Ask me about **odoo arcitucture**
 
 - 📫 How to reach me **https://www.linkedin.com/in/nazir-khan-813b59208**
 
